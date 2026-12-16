@@ -1,6 +1,6 @@
 # pi-treat
 
-Give your [pi](https://pi.dev) agent a little break after a long job.
+Give your [pi](https://pi.dev) agent a little break after a long job. This is just a funny little joke of an extension that came from some conversations with coworkers.
 
 ```text
 /matcha for catching that race condition
