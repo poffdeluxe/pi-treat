@@ -12,9 +12,13 @@ Both commands work without a note. If the agent is busy, the treat waits until i
 - 🍵 `/matcha` picks a random latte and keeps your running total in `~/.pi/agent/matcha-count.json`.
 - 🚬 `/smoke` sends the agent somewhere fictional to decompress for a sentence or two. No timer, no actual pause.
 
-## Install from a local checkout
+## Install
 
-If you already have `~/.pi/agent/extensions/matcha.ts`, move it outside the extensions directory first to avoid registering `/matcha` twice. Leave the count file in place.
+```sh
+pi install git:github.com/poffdeluxe/pi-treat
+```
+
+Or install from a local checkout:
 
 ```sh
 pi install /absolute/path/to/pi-treat
